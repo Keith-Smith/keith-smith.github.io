@@ -1,5 +1,10 @@
 import { Project } from "../types/project";
 
+const PSS_DEMO_URL =
+  process.env.NEXT_PUBLIC_PSS_DEMO_URL || "https://pss.keithsmith.dev";
+const AIWA_DEMO_URL =
+  process.env.NEXT_PUBLIC_AIWA_DEMO_URL || "https://aiwa.keithsmith.dev";
+
 export const projects: Project[] = [
   {
     id: "portfolio",
@@ -20,6 +25,7 @@ export const projects: Project[] = [
       "Stateless clinical trial prescreening dashboard and FastAPI service showing 'Work Done' metrics, study matching, and patient workflow management.",
     tags: ["Healthcare", "FastAPI", "Docker", "Cloud Run"],
     githubRepo: "Keith-Smith/pss-demo",
+    demoUrl: PSS_DEMO_URL,
     hostingTier: "Cloud Run (Stateless)",
     status: "In Migration",
     featured: true,
@@ -31,6 +37,7 @@ export const projects: Project[] = [
       "Interactive AI-powered school management RPG with SQLite persistence and WebSocket streaming to local Ollama LLMs on an RTX 4090.",
     tags: ["AI", "FastAPI", "WebSockets", "Ollama"],
     githubRepo: "Keith-Smith/aiwa",
+    demoUrl: AIWA_DEMO_URL,
     hostingTier: "Cloudflare Tunnel (Local GPU)",
     status: "In Migration",
     featured: true,

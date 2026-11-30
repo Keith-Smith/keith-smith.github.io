@@ -23,17 +23,18 @@ export function ProjectCard({ project }: ProjectCardProps) {
             </span>
           )}
         </div>
-        <div className="flex gap-2 shrink-0">
+        <div className="flex items-center gap-2 shrink-0">
           {project.githubRepo && (
             <a
               href={`https://github.com/${project.githubRepo}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-muted-foreground hover:text-primary transition-colors"
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-xs font-medium text-muted-foreground hover:text-primary hover:bg-secondary/70 transition-colors"
               aria-label={`View ${project.title} source on GitHub`}
               title="View Source"
             >
-              <Github className="w-5 h-5" />
+              <Github className="w-4 h-4" />
+              <span>Source</span>
             </a>
           )}
           {project.demoUrl && (
@@ -41,11 +42,12 @@ export function ProjectCard({ project }: ProjectCardProps) {
               href={project.demoUrl}
               target={isExternalDemo ? "_blank" : undefined}
               rel={isExternalDemo ? "noopener noreferrer" : undefined}
-              className="text-muted-foreground hover:text-primary transition-colors"
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-xs font-medium bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
               aria-label={`Open ${project.title} demo`}
               title="View Demo"
             >
-              <ExternalLink className="w-5 h-5" />
+              <ExternalLink className="w-3.5 h-3.5" />
+              <span>Demo</span>
             </Link>
           )}
         </div>
