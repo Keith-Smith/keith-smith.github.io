@@ -12,8 +12,8 @@ export const projects: Project[] = [
     description:
       "Static Next.js 16 + React 19 + MDX portfolio hosted 24/7 on Cloudflare Pages / GitHub Pages, serving as the hub for decoupled cloud and local AI demos.",
     tags: ["Next.js", "Tailwind v4", "MDX", "Static Export"],
-    githubRepo: "Keith-Smith/keith-smith.github.io",
-    demoUrl: "https://keith-smith.github.io",
+    githubRepo: "Keith-Smith/portfolio-core",
+    demoUrl: process.env.NEXT_PUBLIC_PORTFOLIO_URL || "https://keithsmith.dev",
     hostingTier: "Static (Cloudflare / GitHub Pages)",
     status: "Live",
     featured: true,
