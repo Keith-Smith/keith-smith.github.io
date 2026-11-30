@@ -1,9 +1,7 @@
 import { Project } from "../types/project";
 
-const PSS_DEMO_URL =
-  process.env.NEXT_PUBLIC_PSS_DEMO_URL || "https://pss.keithsmith.dev";
-const AIWA_DEMO_URL =
-  process.env.NEXT_PUBLIC_AIWA_DEMO_URL || "https://aiwa.keithsmith.dev";
+const PSS_DEMO_URL = process.env.NEXT_PUBLIC_PSS_DEMO_URL || "/pss";
+const AIWA_DEMO_URL = process.env.NEXT_PUBLIC_AIWA_DEMO_URL || undefined;
 
 export const projects: Project[] = [
   {
@@ -28,7 +26,7 @@ export const projects: Project[] = [
     githubRepo: "Keith-Smith/pss-demo",
     demoUrl: PSS_DEMO_URL,
     hostingTier: "Cloud Run (Stateless)",
-    status: "In Migration",
+    status: "Live",
     featured: true,
   },
   {
