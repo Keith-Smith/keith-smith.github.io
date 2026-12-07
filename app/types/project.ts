@@ -1,7 +1,9 @@
 export type HostingTier =
   | "Static (Cloudflare / GitHub Pages)"
   | "Cloud Run (Stateless)"
-  | "Cloudflare Tunnel (Local GPU)";
+  | "Cloudflare Tunnel (Local GPU)"
+  | "On-Device Native (Android / Room)"
+  | "Local-First Desktop / CLI";
 
 export interface Project {
   id: string;
@@ -11,7 +13,7 @@ export interface Project {
   githubRepo?: string; // e.g. "Keith-Smith/keith-smith.github.io"
   demoUrl?: string; // External URL or internal route
   hostingTier?: HostingTier;
-  status?: "Live" | "In Migration" | "Planned";
+  status?: "Live" | "Active Build" | "In Migration" | "Planned";
   image?: string;
   featured?: boolean;
 }

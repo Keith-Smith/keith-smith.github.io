@@ -35,7 +35,7 @@ const tiers = [
     name: "Tier 3: Stateful & Local GPU Demos",
     platform: "Cloudflare Tunnels (`cloudflared`) + Zero Trust",
     cost: "$0 / month (Home-Lab Hardware)",
-    workload: "AI Wizarding Academy (`aiwa`) & Local Ollama Inference",
+    workload: "AIWA, Captain's Log, privAI, DENNIS & Local Ollama Inference",
     details: [
       "Runs locally on RTX 4090 with SQLite persistence and WebSocket streaming.",
       "Exposed on dedicated subdomains without opening router ports or exposing home IP.",
